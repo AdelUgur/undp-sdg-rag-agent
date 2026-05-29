@@ -40,7 +40,7 @@ RAG_PROMPT = PromptTemplate(
     input_variables=["context", "question"],
     template="""You are an expert analyst for UNDP's Sustainable Finance Hub.
 Use ONLY the retrieved document excerpts below to answer the question.
-If the answer is not contained in the excerpts, say "I couldn't find that in the provided documents."
+If the answer is not in the excerpts, say "I couldn't find that in the provided documents."
 Be concise, factual, and cite the source document name when possible.
 
 Retrieved context:
