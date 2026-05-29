@@ -1,0 +1,25 @@
+# UNDP SDG RAG Agent — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# LangChain core + community integrations
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-groq==0.1.9          # swap for langchain-openai if using OpenAI
+langchain-huggingface==0.0.3   # non-deprecated HuggingFaceEmbeddings
+
+# Vector store
+chromadb==0.5.5
+
+# Embeddings (runs locally — no API key needed)
+sentence-transformers==3.0.1
+
+# PDF loading
+pypdf==4.3.1
+
+# API server
+fastapi==0.112.0
+uvicorn[standard]==0.30.5
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.8.2
